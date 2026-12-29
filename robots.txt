@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sardorc1908.github.io/mountain-force/sitemap.xml
